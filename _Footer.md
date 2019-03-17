@@ -1,1 +1,1 @@
-[https://xerosecurity.com](Copyright (c) XeroSecurity - https://xerosecurity.com)
+[Copyright (c) XeroSecurity - https://xerosecurity.com](https://xerosecurity.com)
