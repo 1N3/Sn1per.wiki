@@ -8,6 +8,8 @@ SLACK_CHANNEL="yourprivatechannel"
 If you don't already have a Slack API key, you can generate one here: 
 https://api.slack.com/custom-integrations/legacy-tokens
 
+You will also need to create a Slack account and channel to send your notifications to.
+
 After, you will need to edit your ~/.sniper.conf file with the following values that suite your needs:
 
 ```
