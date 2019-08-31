@@ -1,3 +1,5 @@
+![alt tag](https://github.com/1N3/Sn1per/blob/master/Sn1per.jpg)
+
 ### Help Topics
 
 - [x] Burpsuite Professional 2.x integration (https://github.com/1N3/Sn1per/wiki/Burpsuite-Professional-2.x-Integration)
