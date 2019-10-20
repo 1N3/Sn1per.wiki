@@ -31,13 +31,12 @@ Sn1per currently uses the following tools and plugins:
 - Whois
 - Metagoofil
 - Inurlbr
+- Waybackmachine
 
 ## Scanning
 - NMap
 - AMap
-- Ping
 - SSH-audit
-- Jexboss
 
 ## Vuln Scans
 - OpenVAS
@@ -47,6 +46,7 @@ Sn1per currently uses the following tools and plugins:
 ## Exploitation
 - Metasploit
 - NMap Scripts
+- Jexboss
 - Findsploit (https://github.com/1N3/Findsploit)
 
 ## Brute Force
@@ -68,7 +68,6 @@ Sn1per currently uses the following tools and plugins:
 - Clusterd
 - CMSMap
 - Shocker
-- Waybackmachine
 
 ## SSL/TLS
 - SSLScan
