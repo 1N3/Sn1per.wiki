@@ -1,4 +1,4 @@
-To integrate Hunter.io API integration into Sn1per, edit your ~/.sniper.conf file and enter the appropriate value for the following:
+To integrate Hunter.io API integration into Sn1per, edit your /root/.sniper.conf file and enter the appropriate value for the following:
 
 ```
 # HUNTER.IO API KEY
