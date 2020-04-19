@@ -1,4 +1,4 @@
-To configure Sn1per to use the appropriate IP/port for reverse Metasploit connections, edit your ~/.sniper.conf file and replace the following values:
+To configure Sn1per to use the appropriate IP/port for reverse Metasploit connections, edit your /root/.sniper.conf file and replace the following values:
 
 ```
 # METASPLOIT SCANNER CONFIG
