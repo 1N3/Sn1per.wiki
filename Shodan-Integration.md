@@ -1,4 +1,4 @@
-To integrate Shodan sub-domain retrieval into Sn1per, edit your ~/.sniper.conf file and enter your Shodan API key and enable the Shodan plugin by changing the value to "1":
+To integrate Shodan sub-domain retrieval into Sn1per, edit your /root/.sniper.conf file and enter your Shodan API key and enable the Shodan plugin by changing the value to "1":
 
 ```
 # SHODAN API KEY
