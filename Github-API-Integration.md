@@ -8,7 +8,7 @@ GITHUB_SUBDOMAINS="1"
 
 You can then run "recon" mode to pull all discovered sub-domains from Github (ie. sniper -t website.com -m stealth -re -w website.com).
 
-If you want to enable automated Github leak searching, you need to edit your /usr/share/sniper/plugins/gitGraber/config.py file with your API tokens for Github/Slack/Telegram, etc.
+If you want to enable automated Github leak searches, you need to edit your /usr/share/sniper/plugins/gitGraber/config.py file with your API tokens for Github/Slack/Telegram, etc.
 
 ```
 GITHUB_TOKENS = ['_____ENTER YOUR API KEY HERE_____']
