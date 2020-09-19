@@ -20,7 +20,9 @@ SLACK_WEBHOOK_URL="https://hooks.slack.com/services/T*ff7kL/BG9fdf9*/wddf93jvjff
 SLACK_CHANNEL="sn1per-professional"
 ```
 
-Update your ```/root/.sniper.conf``` file with the following values:
+*NOTE:* If you don't have a ```/root/.sniper_api_keys.conf``` file, you will need to create it.
+
+Next, update your ```/root/.sniper.conf``` file with the following values:
 
 ```
 SLACK_NOTIFICATIONS="1"
