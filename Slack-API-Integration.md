@@ -1,6 +1,6 @@
 ### Create your Slack app
 
-To integrate Slack API notifications into Sn1per, you will need to create a new Slack application for notifications here: [https://api.slack.com/start](https://api.slack.com/start).
+To integrate Slack API notifications into Sn1per, you will need to create a new Slack application for notifications here: [https://api.slack.com/start](https://api.slack.com/apps?new_app=1).
 
 1. Give the new app a name (ie. _Sn1per Notifications_) and select a workspace to add your app to.
 2. Click the "**Add features and functionality**" > "**Incoming Webhooks**" link. 
