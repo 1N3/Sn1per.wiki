@@ -1,4 +1,4 @@
-To enable automated Burpsuite scans via Sn1per, you must have Burpsuite Professional 2.x running with the following configuration under User options > Misc > REST API.
+To enable automated Burpsuite scans via Sn1per, you must have Burpsuite Professional 2020.x or newer running with the following configuration under User options > Misc > REST API.
 
 * REST API service enabled on port 1338/tcp (localhost)
 * Allow access without API key enabled
