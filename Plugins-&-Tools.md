@@ -1,3 +1,5 @@
+![](https://xerosecurity.com/images/Sn1per-Diagram.png)
+
 Sn1per currently uses the following tools and plugins:
 
 ## Recon/Sub-domain Enumeration
