@@ -1,1 +1,1 @@
-[Copyright (c) XeroSecurity - https://xerosecurity.com](https://xerosecurity.com)
+[Copyright (c) Sn1perSecurity - https://sn1persecurity.com](https://sn1persecurity.com)
