@@ -16,4 +16,3 @@ BURP_SCAN="1"
 
 After setting up Burpsuite, you can then run "webscan" mode or "masswebscan" mode to initiate an automated Burpsuite scan against a defined target (ie. sniper -t website.com -m webscan -w website.com).
 
-**Demo Video:** https://www.youtube.com/embed/fmcUvk0TyZk
