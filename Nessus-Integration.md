@@ -2,7 +2,7 @@
 This add-on requires a [Sn1per Professional v8.0](https://xerosecurity.com) license along with the following add-ons and components:
 - Command Execution Add-on
 - Nessus Add-on
-- Nessus v8.11.x
+- Nessus v8.x
 
 This assumes that you already have a working Nessus installation running the latest version (8.11.x). If not, you can obtain a free Nessus license from https://www.tenable.com/downloads/nessus?loginAttempted=true
 
