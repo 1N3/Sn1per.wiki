@@ -26,4 +26,4 @@ In addition to the above configuration options, Sn1per can also load dynamic con
 
 ```sniper -t 127.0.0.1 -m web -c /usr/share/sniper/conf/sc0pe_only_webscan -w 127.0.0.1```
 
-See /usr/share/sniper/conf/ for examples and templates.
+See /usr/share/sniper/conf/ for examples and templates along with our wiki documentation [here](https://github.com/1N3/Sn1per/wiki/Sn1per-Configuration-Templates).
