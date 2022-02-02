@@ -17,5 +17,6 @@
 - [x] Metasploit integration (https://github.com/1N3/Sn1per/wiki/Metasploit-Integration)
 - [x] Nessus integration (https://github.com/1N3/Sn1per/wiki/Nessus-Integration)
 - [x] OpenVAS API integration (https://github.com/1N3/Sn1per/wiki/OpenVAS-Integration)
+- [x] GVM 21.x API integration (https://github.com/1N3/Sn1per/wiki/https://github.com/1N3/Sn1per/wiki/GVM-21.x-Integration)
 - [x] Slack API integration (https://github.com/1N3/Sn1per/wiki/Slack-API-Integration)
 - [x] WPScan API integration (https://github.com/1N3/Sn1per/wiki/WPScan-API-Integration)
