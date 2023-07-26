@@ -18,6 +18,7 @@ To configure Sn1per for your system, you can edit the /root/.sniper.conf file an
 Sn1per will load the following locations to set various options required for Sn1per in the following order:
 1. /usr/share/sniper/sniper.conf # The default Sn1per configuration file
 2. /root/.sniper.conf # User specified Sn1per configuration file (persistent config)
+3. **For Sn1per Professional and Enterprise customers:** The configuration options located in the selected conf under /sniper/conf/ will be loaded for the scan.
 3. /root/.sniper_api_keys.conf # User specific API keys and credentials (persistent config)
 
 Any changes made to the persistent config files will NOT be overwritten by future upgrades of Sn1per. 
